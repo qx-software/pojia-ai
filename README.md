@@ -17,4 +17,4 @@ GPT-6 破甲 · Claude 破甲 · DeepSeek / Qwen 破甲
 
 兼容 OpenAI / Anthropic API｜按 Token 计费｜按需使用
 
-👉 立即体验 https://offleash.work
+👉 立即体验 https://offleash.work/login
